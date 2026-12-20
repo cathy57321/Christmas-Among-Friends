@@ -1,137 +1,209 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Christmas Among Friends - Stitches to Remember</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Among Friends - Stitches to Remember</title>
+<meta name="description" content="14 designers share 14 free Christmas cross stitch designs, one each day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root {
+  --berry: #a3262f;
+  --pine: #1f4d3a;
+  --gold: #b8892b;
+  --linen: #f5ecd8;
+  --card: #fffaf0;
+  --ink: #33291f;
+  --stitch: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14'%3E%3Cg stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M3 3L11 11M11 3L3 11' stroke='%23a3262f'/%3E%3Cpath d='M17 3L25 11M25 3L17 11' stroke='%231f4d3a'/%3E%3C/g%3E%3C/svg%3E");
+}
+* { box-sizing: border-box; }
+html { color-scheme: light; }
+body {
+  margin: 0;
+  color: var(--ink);
+  font: 1.2rem/1.7 Lora, Georgia, "Times New Roman", serif;
+  background-color: var(--linen);
+  /* faint grid, like aida cloth */
+  background-image:
+    linear-gradient(rgba(120,90,50,.09) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120,90,50,.09) 1px, transparent 1px);
+  background-size: 9px 9px;
+}
+.stitchrow { height: 14px; background: var(--stitch) repeat-x center; }
+header { text-align: center; padding: 2.5rem 1.25rem 1rem; }
+h1 {
+  margin: 0;
+  font: 700 clamp(2.8rem, 9vw, 5rem)/1.05 "Dancing Script", cursive;
+  color: var(--berry);
+}
+h1 span {
+  display: block;
+  margin-top: .6rem;
+  font: italic 400 clamp(1.3rem, 4vw, 1.7rem)/1.3 Lora, Georgia, serif;
+  color: var(--pine);
+}
+.lede { max-width: 34rem; margin: 1.2rem auto 2rem; font-size: 1.3rem; }
+main { max-width: 46rem; margin: 0 auto; padding: 0 1.25rem 3rem; }
+.frame {
+  position: relative;
+  display: block;
+  padding: 14px;
+  background: var(--card);
+  border: 3px solid var(--gold);
+  box-shadow: 0 8px 22px rgba(70,45,20,.22);
+}
+.frame::after {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 2px dashed var(--berry);
+  pointer-events: none;
+}
+.frame img { display: block; width: 100%; height: auto; }
+.day { margin-top: 3.5rem; text-align: center; }
+.day + .day::before, .day:first-of-type::before {
+  content: "";
+  display: block;
+  width: min(260px, 70%);
+  height: 14px;
+  margin: 0 auto 3rem;
+  background: var(--stitch) repeat-x center;
+}
+.tag {
+  display: inline-block;
+  margin: 0 0 .4rem;
+  padding: .3rem 2rem;
+  color: #fff;
+  background: var(--berry);
+  font-weight: 600;
+  font-size: 1.05rem;
+  clip-path: polygon(0 0, 100% 0, calc(100% - 13px) 50%, 100% 100%, 0 100%, 13px 50%);
+}
+h2 {
+  margin: 0;
+  font: 700 clamp(2.2rem, 7vw, 3rem)/1.15 "Dancing Script", cursive;
+  color: var(--pine);
+}
+h2 a { color: inherit; text-decoration: none; border-bottom: 2px dotted var(--gold); }
+.by { margin: .2rem 0 1.2rem; font-style: italic; }
+.ig { display: inline-block; margin-top: 1.1rem; color: var(--berry); font-weight: 600; text-underline-offset: 4px; }
+a:hover { color: var(--berry); }
+a:focus-visible { outline: 3px solid var(--gold); outline-offset: 4px; }
+footer { text-align: center; padding: 0 1.25rem 2.5rem; }
+footer p { margin: 1.5rem 0 0; font: 600 2rem/1.2 "Dancing Script", cursive; color: var(--pine); }
+@media (max-width: 480px) {
+  body { font-size: 1.1rem; }
+  .frame { padding: 10px; }
+  .frame::after { inset: 3px; }
+}
+</style>
 </head>
-  
 <body>
-  <h1>Christmas Among Friends - Stitches to Remember</h1>
-  <h2>14 Designers<br>14 FREE Cross Stitch Designs<br>A Christmas Celebration to Remember!</h2>
-  <figure><img src="Schedule.jpeg"></figure>
+<div class="stitchrow" aria-hidden="true"></div>
+<header>
+  <h1>Christmas Among Friends <span>Stitches to Remember</span></h1>
+  <p class="lede">14 designers, 14 free cross stitch designs, and one Christmas celebration to remember.</p>
+  <a class="frame" href="https://christmas-among-friends.cathy573.workers.dev/Schedule.jpeg" style="max-width:46rem;margin:0 auto">
+    <img src="https://christmas-among-friends.cathy573.workers.dev/Schedule.jpeg" alt="Schedule showing which designer shares a free pattern on each day">
+  </a>
+</header>
+<main>
 
-  <h2>Day One:
-    "<a href="https://www.runningwithneedlesandscissors.com/" target="_blank">Gingerbread Cardinal</a>" 
-    from Running with Needles and Scissors 
-    <a href="https://www.instagram.com/running_w_needles_and_scissors/" target="_blank"><img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-    <a href="https://www.runningwithneedlesandscissors.com/"  target="_blank"><img src="Day1.jpeg" alt="Gingerbread Cardinal Finished Design"></a>
-  </figure>
-  
-  <h2>Day Two:
-    "<a href="https://flamingotoes.com/christmas-bells-cross-stitch-pattern/" target="_blank">Christmas Bells</a>" 
-    from Flamingo Toes   
-    <a href="https://www.instagram.com/flamingotoes/" target="_blank"><img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-    <a href="https://flamingotoes.com/christmas-bells-cross-stitch-pattern/" target="_blank"><img src="Day2.jpeg" alt="Christmas Bells Finished Design"></a>
-  </figure>
+    <article class="day">
+      <p class="tag">Day One</p>
+      <h2><a href="https://www.runningwithneedlesandscissors.com/">Gingerbread Cardinal</a></h2>
+      <p class="by">from Running with Needles and Scissors</p>
+      <a class="frame" href="https://www.runningwithneedlesandscissors.com/"><img src="https://christmas-among-friends.cathy573.workers.dev/Day1.jpeg" alt="Gingerbread Cardinal, the finished cross stitch design from Running with Needles and Scissors" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/running_w_needles_and_scissors/">Follow Running with Needles and Scissors on Instagram</a></p>
+    </article>
 
-  <h2>Day Three:
-    "<a href="https://needleworkpress.com/shop/ols/products/comfort-and-joy" target="_blank">Comfort & Joy</a>" 
-    from Needlework Press
-    <a href="https://www.instagram.com/needleworkpress/" target="_blank"><img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-    <a href="https://needleworkpress.com/shop/ols/products/comfort-and-joy" target="_blank"><img src="Day3.jpeg" alt="Comfort & Joy Finished Design"></a>
-  </figure>
+    <article class="day">
+      <p class="tag">Day Two</p>
+      <h2><a href="https://flamingotoes.com/christmas-bells-cross-stitch-pattern/">Christmas Bells</a></h2>
+      <p class="by">from Flamingo Toes</p>
+      <a class="frame" href="https://flamingotoes.com/christmas-bells-cross-stitch-pattern/"><img src="https://christmas-among-friends.cathy573.workers.dev/Day2.jpeg" alt="Christmas Bells, the finished cross stitch design from Flamingo Toes" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/flamingotoes/">Follow Flamingo Toes on Instagram</a></p>
+    </article>
 
-  <h2>Day Four:
-    "<a href="https://paisleysandpolkadots.com/products/picking-candy-canes-cross-stitch-pdf-pattern" target="_blank">Picking Candy Canes</a>" 
-    from Paisleys & Polka Dots
-    <a href="https://www.instagram.com/paisleysandpolkadots/" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-  <a href="https://paisleysandpolkadots.com/products/picking-candy-canes-cross-stitch-pdf-pattern" target="_blank"><img src="Day4.jpeg" alt="Picking Candy Canes Finished Design"></a>
-  </figure>
-  
-  <h2>Day Five:
-    "<a href="https://drive.google.com/file/d/1wrhGGO0oiby_rCU1yBbBA6yFJiKiz9os/view" target="_blank">Let It Snow</a>" 
-    from Finally a Farmgirl
-    <a href="https://www.instagram.com/finally_a_farmgirl/" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-    <a href="https://drive.google.com/file/d/1wrhGGO0oiby_rCU1yBbBA6yFJiKiz9os/view" target="_blank"><img src="Day5.jpeg" alt="Let It Snow Finished Design"></a>
-  </figure>
-  
-  <h2>Day Six:
-    "<a href="https://www.pineneedlesonline.com/" target="_blank" target="_blank">Christmas in the Village</a>" 
-    from Sandra Workman of Pine Needles
-    <a href="https://www.instagram.com/pineneedlesutah/" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-  <a href="https://www.pineneedlesonline.com/" target="_blank"><img src="Day6.jpeg" alt="Christmas in the Village Finished Design"></a>
-  </figure>
+    <article class="day">
+      <p class="tag">Day Three</p>
+      <h2><a href="https://needleworkpress.com/shop/ols/products/comfort-and-joy">Comfort &amp; Joy</a></h2>
+      <p class="by">from Needlework Press</p>
+      <a class="frame" href="https://needleworkpress.com/shop/ols/products/comfort-and-joy"><img src="https://christmas-among-friends.cathy573.workers.dev/Day3.jpeg" alt="Comfort &amp; Joy, the finished cross stitch design from Needlework Press" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/needleworkpress/">Follow Needlework Press on Instagram</a></p>
+    </article>
 
-  <h2>Day Seven:
-    "<a href="https://farmhousenotforgotten.blogspot.com/" target="_blank">Swimming Swan</a>" 
-    from Notforgotten Farm
-    <a href="https://www.instagram.com/notforgottenfarm/" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-  <a href="https://farmhousenotforgotten.blogspot.com/" target="_blank"><img src="Day7.jpeg" alt="Swimming Swan"></a>
-  </figure>
-  
-  <h2>Day Eight:
-    "<a href="https://www.screendoorneedleworks.com/products/i-ll-be-home" target="_blank">I'll Be Home</a>" 
-    from Screendoor Needleworks
-    <a href="https://www.instagram.com/screendoorneedleworks/" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-  <a href="https://www.screendoorneedleworks.com/products/i-ll-be-home" target="_blank"><img src="Day8.jpeg"></a>
-  </figure>
-  
-  <h2>Day Nine:
-    "<a href="https://shop.nicholspohr.com/" target="_blank">Softly Falls the Snow</a>" 
-    by Nichol Spohr
-    <a href="https://www.instagram.com/nicholspohr/" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-  <a href="https://shop.nicholspohr.com/" target="_blank"><img src="Day9.jpeg"></a>
-  </figure>
+    <article class="day">
+      <p class="tag">Day Four</p>
+      <h2><a href="https://paisleysandpolkadots.com/products/picking-candy-canes-cross-stitch-pdf-pattern">Picking Candy Canes</a></h2>
+      <p class="by">from Paisleys &amp; Polka Dots</p>
+      <a class="frame" href="https://paisleysandpolkadots.com/products/picking-candy-canes-cross-stitch-pdf-pattern"><img src="https://christmas-among-friends.cathy573.workers.dev/Day4.jpeg" alt="Picking Candy Canes, the finished cross stitch design from Paisleys &amp; Polka Dots" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/paisleysandpolkadots/">Follow Paisleys &amp; Polka Dots on Instagram</a></p>
+    </article>
 
-  <h2>Day Ten:
-  "<a href="https://www.facebook.com/Les-Secrets-de-Marie-100057082345073/" target="_blank">Sweet Noël</a>" 
-    from Marie Claude
-    <a href="https://www.instagram.com/marieclaudepicon/" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-    <a href="https://www.facebook.com/Les-Secrets-de-Marie-100057082345073/" target="_blank"><img src="Day10.jpeg"></a>
-  </figure>
+    <article class="day">
+      <p class="tag">Day Five</p>
+      <h2><a href="https://drive.google.com/file/d/1wrhGGO0oiby_rCU1yBbBA6yFJiKiz9os/view">Let It Snow</a></h2>
+      <p class="by">from Finally a Farmgirl</p>
+      <a class="frame" href="https://drive.google.com/file/d/1wrhGGO0oiby_rCU1yBbBA6yFJiKiz9os/view"><img src="https://christmas-among-friends.cathy573.workers.dev/Day5.jpeg" alt="Let It Snow, the finished cross stitch design from Finally a Farmgirl" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/finally_a_farmgirl/">Follow Finally a Farmgirl on Instagram</a></p>
+    </article>
 
-  <h2>Day Eleven:
-  "<a href="https://www.facebook.com/thesnowflowerdiaries" target="_blank">On Wings of Love</a>" 
-    from The Snowflower Diaries
-    <a href="https://www.instagram.com/thesnowflowerdiariesofficial" target="_blank">
-      <img src="Instagram-icon.png" alt="Instagram icon" width="28" height="28">
-    </a>
-  </h2>
-  <figure>
-    <a href="https://www.facebook.com/thesnowflowerdiaries" target="_blank"><img src="Day11.jpeg"></a>
-  </figure>
+    <article class="day">
+      <p class="tag">Day Six</p>
+      <h2><a href="https://www.pineneedlesonline.com/">Christmas in the Village</a></h2>
+      <p class="by">from Sandra Workman of Pine Needles</p>
+      <a class="frame" href="https://www.pineneedlesonline.com/"><img src="https://christmas-among-friends.cathy573.workers.dev/Day6.jpeg" alt="Christmas in the Village, the finished cross stitch design from Sandra Workman of Pine Needles" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/pineneedlesutah/">Follow Sandra Workman of Pine Needles on Instagram</a></p>
+    </article>
 
+    <article class="day">
+      <p class="tag">Day Seven</p>
+      <h2><a href="https://farmhousenotforgotten.blogspot.com/">Swimming Swan</a></h2>
+      <p class="by">from Notforgotten Farm</p>
+      <a class="frame" href="https://farmhousenotforgotten.blogspot.com/"><img src="https://christmas-among-friends.cathy573.workers.dev/Day7.jpeg" alt="Swimming Swan, the finished cross stitch design from Notforgotten Farm" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/notforgottenfarm/">Follow Notforgotten Farm on Instagram</a></p>
+    </article>
 
+    <article class="day">
+      <p class="tag">Day Eight</p>
+      <h2><a href="https://www.screendoorneedleworks.com/products/i-ll-be-home">I'll Be Home</a></h2>
+      <p class="by">from Screendoor Needleworks</p>
+      <a class="frame" href="https://www.screendoorneedleworks.com/products/i-ll-be-home"><img src="https://christmas-among-friends.cathy573.workers.dev/Day8.jpeg" alt="I'll Be Home, the finished cross stitch design from Screendoor Needleworks" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/screendoorneedleworks/">Follow Screendoor Needleworks on Instagram</a></p>
+    </article>
 
-  
+    <article class="day">
+      <p class="tag">Day Nine</p>
+      <h2><a href="https://shop.nicholspohr.com/">Softly Falls the Snow</a></h2>
+      <p class="by">by Nichol Spohr</p>
+      <a class="frame" href="https://shop.nicholspohr.com/"><img src="https://christmas-among-friends.cathy573.workers.dev/Day9.jpeg" alt="Softly Falls the Snow, the finished cross stitch design from Nichol Spohr" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/nicholspohr/">Follow Nichol Spohr on Instagram</a></p>
+    </article>
+
+    <article class="day">
+      <p class="tag">Day Ten</p>
+      <h2><a href="https://www.facebook.com/Les-Secrets-de-Marie-100057082345073/">Sweet Noël</a></h2>
+      <p class="by">from Marie Claude</p>
+      <a class="frame" href="https://www.facebook.com/Les-Secrets-de-Marie-100057082345073/"><img src="https://christmas-among-friends.cathy573.workers.dev/Day10.jpeg" alt="Sweet Noël, the finished cross stitch design from Marie Claude" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/marieclaudepicon/">Follow Marie Claude on Instagram</a></p>
+    </article>
+
+    <article class="day">
+      <p class="tag">Day Eleven</p>
+      <h2><a href="https://www.facebook.com/thesnowflowerdiaries">On Wings of Love</a></h2>
+      <p class="by">from The Snowflower Diaries</p>
+      <a class="frame" href="https://www.facebook.com/thesnowflowerdiaries"><img src="https://christmas-among-friends.cathy573.workers.dev/Day11.jpeg" alt="On Wings of Love, the finished cross stitch design from The Snowflower Diaries" loading="lazy"></a>
+      <p><a class="ig" href="https://www.instagram.com/thesnowflowerdiariesofficial">Follow The Snowflower Diaries on Instagram</a></p>
+    </article>
+
+    <!-- To add Days Twelve to Fourteen, copy an <article class="day"> block above and change the text, links, and DayN.jpeg name. -->
+</main>
+<footer>
+  <div class="stitchrow" aria-hidden="true"></div>
+  <p>Happy stitching, and Merry Christmas!</p>
+</footer>
 </body>
 </html>
-
-
